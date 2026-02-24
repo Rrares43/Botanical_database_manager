@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ComboBox?> 
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+
+<VBox spacing="10.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="plantation.addplantcharController">
+   <children>
+      <Label text="Select Plant" />
+      <ComboBox fx:id="cb_plant" prefWidth="250.0" />
+      
+      <Label text="Select Characteristic" />
+      <ComboBox fx:id="cb_char" prefWidth="250.0" />
+      
+      <Label text="Value" />
+      <TextField fx:id="txt_pc_value" />
+      
+      <HBox spacing="10.0" alignment="CENTER_RIGHT">
+         <children>
+            <Button text="Link" onAction="#handleSave" />
+            <Button text="Cancel" onAction="#handleCancel" />
+         </children>
+      </HBox>
+   </children>
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+</VBox>
